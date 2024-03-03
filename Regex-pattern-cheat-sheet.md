@@ -56,6 +56,6 @@ markers `^` and `$`. Some features, such as boundary assertions, lookahead, and
 backreferences, are not supported.
 
 While the above examples show how text matching with regex patterns translates
-to this library, do not forget that is a parsing library! Use it for _parsing_
-appropriate values from `Text` when that is the right thing to do.
+to this library, do not forget that this is a parsing library! Use it for
+_parsing_ appropriate values from `Text` when that is the right thing to do.
 
